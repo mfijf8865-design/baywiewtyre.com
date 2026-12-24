@@ -1,0 +1,49 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Baywiew Tyre &amp; Auto</title><link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{font:300 17px/1.55 'Inter Tight',Helvetica,Arial,sans-serif;background:#000;color:#fff}
+h1,h2,h3,b{font-weight:700;letter-spacing:-.025em;line-height:1.05}h1{font-size:clamp(3rem,9vw,7.5rem)}h2{font-size:clamp(2.1rem,5vw,4.2rem);margin-bottom:24px}h2 span{font-weight:300}
+a{color:inherit;text-decoration:none}img{max-width:100%}
+nav{position:fixed;inset:0 0 auto;z-index:9;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding:14px 5vw;background:#000d}
+nav div{display:flex;gap:22px;font-size:15px}
+header{min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:100px 5vw 8vh;position:relative;overflow:hidden}
+header>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 30%;animation:zoom 2s ease-out both}
+header:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#000 5%,#0000 70%)}
+header>*:not(img){position:relative;z-index:1}header h1,header p{animation:up .9s both}header p{font-size:1.4rem;margin:16px 0 24px;animation-delay:.2s}
+.btn,button{display:inline-block;align-self:flex-start;background:#004dff;color:#fff;border:0;border-radius:10px;padding:15px 30px;font:500 17px 'Inter Tight',sans-serif;cursor:pointer;transition:transform .2s,background .2s}
+.btn:hover,button:hover{transform:translateY(-3px);background:#1f9bff}
+section{padding:90px 5vw}.blue{background:#004dff}.grey{background:#e6e6e6;color:#000}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center}.two>img{width:100%;border:1px solid #fff8}
+.brands{display:grid;grid-template-columns:1fr 1fr;gap:10px;list-style:none;padding:28px 0 0;border-top:1px solid #fff}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));margin-top:40px}
+.promos{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+article{background:#004dff;padding:28px;transition:transform .25s}article:hover{transform:translateY(-6px)}article h3{font-size:1.35rem;margin-bottom:12px}article h3 small{display:block;font:300 1.2rem/1.3 'Inter Tight',sans-serif}
+.promos article:nth-child(n+4){background:#e6e6e6;color:#000}
+.big{min-height:85vh;display:flex;align-items:center;background:linear-gradient(90deg,#000c,#0002),url(img/tools.jpg) center/cover}.big h2{max-width:14em}
+form{display:grid;gap:18px}label{display:grid;gap:6px;font-size:15px}
+input,textarea{width:100%;padding:13px;border-radius:8px;border:1px solid #777;background:transparent;color:inherit;font:inherit}
+:focus-visible{outline:3px solid #1f9bff;outline-offset:2px}
+.wide{width:100%;height:60vh;object-fit:cover;display:block}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:30px;padding:50px 5vw}footer b{color:#1f9bff;font-size:1.5rem;max-width:9em}
+.js .r{opacity:0;transform:translateY(30px);transition:.7s}.js .r.on{opacity:1;transform:none}
+@keyframes up{from{opacity:0;transform:translateY(50px)}}@keyframes zoom{from{transform:scale(1.15)}}
+@media(max-width:760px){.two{grid-template-columns:1fr}section{padding:64px 6vw}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .r{opacity:1;transform:none}}
+</style></head><body>
+<nav><b data-c="name"></b><div><a href="#services">Services</a><a href="#promos">Promotions</a><a href="#quote">Quote</a><a href="#contact">Contact</a></div></nav>
+<header><img src="img/hero.jpg" alt="Mechanic inspecting an engine"><h1>Ready for the<br>road ahead</h1><p>Tyres, servicing, and wheel alignments.</p><a class="btn" href="#quote">Get a tyre quote</a></header>
+<section class="blue two"><div class="copy r"><h2>Performance <span>you can feel, brands you can trust.</span></h2><ul class="brands"><li>Ravenstone Tyres</li><li>TorqueMaster</li><li>ApexGrip</li><li>IronTrail</li><li>Dynatrax</li><li>Vortexon</li><li>RoadFyre</li><li>Velonix</li><li>GripWell</li><li>TrailEdge</li><li>MileCore</li><li>SureStep Tyres</li></ul></div><img class="r" src="img/lift.jpg" alt="Mechanic at work" loading="lazy"></section><section class="two" id="quote"><div class="r"><h2>Get your<br>tyre quote</h2><p>Complete the form and our team will be in touch with a personalised, no-obligation tyre quote — fast, easy, and tailored to your needs.</p></div><form class="r" data-send="wa"><label>Name<input name="Name" type="text" required></label><label>Contact number<input name="Phone" type="tel" required></label><label>Vehicle make and model<input name="Vehicle" type="text" required></label><label>Year<input name="Year" type="number" required></label><label>Tyre size, if known (e.g. 205/55R16, on your tyre sidewall)<input name="Tyre size" type="text"></label><button>Send on WhatsApp</button></form></section><section class="blue two"><div class="copy r"><h2>Performance<br>that never tires</h2><p>We believe every journey deserves quality, grip, and confidence. From our humble beginnings to today, we’ve built our name on trusted brands and unbeatable service.</p></div><img class="r" src="img/engine.jpg" alt="Mechanic at work" loading="lazy"></section><section id="services"><h2>Our services</h2><p>Everything your tyres need — all in one stop.</p><div class="grid"><article class="r"><h3>01&emsp;Tyre Fitting</h3><p>Professional installation to ensure a perfect fit, maximum grip, and even wear — every time.</p></article><article class="r"><h3>02&emsp;Wheel Alignment</h3><p>We use advanced alignment tools to keep your steering straight and your ride smooth.</p></article><article class="r"><h3>03&emsp;Balancing & Rotation</h3><p>Extend tyre life and improve handling with regular balancing and rotation by our experts.</p></article><article class="r"><h3>04&emsp;Puncture Repair</h3><p>Fast, reliable repairs that get you back on the road — without the flat feeling.</p></article></div></section><section class="big"><h2 class="r">From expert fitting to precision alignment, we offer a full range of services designed to keep you safe, steady, and rolling smoothly.</h2></section><section id="promos"><h2>Active promotions</h2><div class="grid promos"><article class="r"><h3>Ravenstone Tyres<small>Buy 3, Get 1 Free</small></h3><p>Upgrade your ride with premium Ravenstone grip and get your fourth tyre on us this month only.</p></article><article class="r"><h3>TorqueMaster<small>Up to $150 Cashback</small></h3><p>Get rewarded for great traction — earn cashback when you buy any set of 18″ TorqueMaster tyres.</p></article><article class="r"><h3>ApexGrip<small>Free Wheel Alignment</small></h3><p>Purchase four ApexGrip tyres and enjoy a complimentary precision alignment for smoother driving.</p></article><article class="r"><h3>RoadFyre<small>$100 Gift Card</small></h3><p>Score a $100 eGift Card when you choose RoadFyre performance tyres for your SUV or ute.</p></article><article class="r"><h3>Dynatrax<small>20% Off All Terrain Range</small></h3><p>Conquer any road with 20% off Dynatrax all-terrain tyres — built tough for Aussie conditions.</p></article><article class="r"><h3>GripWell<small>Win a Weekend Getaway</small></h3><p>Buy any GripWell tyre set and go in the draw to win a coastal road trip escape for two.</p></article></div></section><section class="blue two"><div class="copy r"><h2>Talk to our team today for the best price on tyres</h2><p style="font-size:2rem">We’ll match any genuine quote</p></div><img class="r" src="img/wheel.jpg" alt="Mechanic at work" loading="lazy"></section><section class="grey two" id="contact"><div class="r"><h2>Contact us</h2><form data-send="mail"><label>Name<input name="Name" type="text" required></label><label>Email address<input name="Email" type="email" required></label><label>Leave a message<textarea name="Message" rows="4" required></textarea></label><button>Send email</button></form></div><img class="r" src="img/desk.jpg" alt="Staff member on the phone" loading="lazy"></section><img class="wide" src="img/laptop.jpg" alt="Car diagnostics on a laptop" loading="lazy">
+<footer><p>Tel: <span data-c="phone"></span><br>Email: <span data-c="email"></span><br>Social: <span data-c="social"></span></p><p data-c="address"></p><b>Ready for the road ahead</b></footer>
+<script>
+// Client er tothyo shudhu ekhane bodlan
+const C={name:"BAYWIEW Tyre & Auto",phone:"123-456-789",whatsapp:"123456789",email:"hello@reallygreatsite.com",social:"@reallygreatsite",address:"123 Anywhere St., Any City, ST 12345"};
+document.querySelectorAll('[data-c]').forEach(e=>e.textContent=C[e.dataset.c]);
+document.querySelectorAll('form').forEach(f=>f.onsubmit=e=>{e.preventDefault();
+const t=encodeURIComponent([...new FormData(f)].map(x=>x.join(': ')).join('\n'));
+if(f.dataset.send==='wa')window.open('https://wa.me/'+C.whatsapp+'?text='+t,'_blank');
+else location.href='mailto:'+C.email+'?subject=Website%20message&body='+t});
+if('IntersectionObserver'in window){document.documentElement.classList.add('js');
+const o=new IntersectionObserver(a=>a.forEach(x=>{if(x.isIntersecting){x.target.classList.add('on');o.unobserve(x.target)}}),{threshold:.1});
+document.querySelectorAll('.r').forEach(e=>o.observe(e))}
+</script></body></html>
